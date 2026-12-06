@@ -1,0 +1,27 @@
+# Steam Achievement Hunter's public copy: what's on GitHub (pigeon-studios-uk/steam-achievement-hunter), which this
+# project mirrors to. It holds the README, CHANGELOG and legal files, never the source. Everything here is written by
+# the release job in achievement-hunter-source (from its public/ folder), so change it there, not here.
+#
+# A v tag comes from that release job too, once the .exe has built. It then attaches the .exe to the GitHub release.
+# This pipeline runs the shared checks, makes the GitLab release, and (free) publishes: Pigeon Versions, Discord,
+# GitHub Discussions and the Overview. See https://gitlab.com/pigeon-studios/tools/ci-templates
+include:
+  - project: pigeon-studios/tools/ci-templates
+    ref: v1.6.0
+    file:
+      - templates/checks.yml
+      - templates/release.yml
+
+variables:
+  PS_RELEASE_KIND: free
+  # This project is apps/achievement-hunter/achievement-hunter-public on GitLab; on GitHub it's steam-achievement-hunter.
+  PS_GITHUB_REPO: steam-achievement-hunter
+
+stages:
+  - test
+
+workflow:
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_COMMIT_TAG
+    - if: $CI_PIPELINE_SOURCE == "web"
