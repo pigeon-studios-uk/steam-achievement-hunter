@@ -8,6 +8,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Minor** versions add features.
 - **Patch** versions fix bugs only.
 
+## [1.0.1] - 2026-12-06
+
+A tidier layout: the Progress page and Settings now use the whole window, and the Licence and Terms in the app match our website.
+
+### Changed
+
+- The Licence and the Terms of Use and Disclaimer, as updated on our website on 6 December 2026. The Licence now gives free advice services for Scotland, Wales and Northern Ireland too, and both say the app shows them in full, in English.
+- The Progress page and every Settings tab now use the whole window, at any size. The completion bars scale to fit.
+- Settings → Legal lists the documents as cards, each with its own icon.
+- Settings → Credits shows the Pigeon Studios logo.
+
 ## [1.0.0] - 2026-12-06
 
 The first release: see, sort and manage your Steam achievements across your whole library, with no sign-in.
@@ -46,4 +57,5 @@ The first release: see, sort and manage your Steam achievements across your whol
 - Settings tabs for Steam (your account, whether your game details are public, check progress again), Data (backups per game, clear pictures or progress, export everything, reset settings), Updates (with these release notes) and Credits.
 - The trophy-and-crosshair logo, sharp at every size, with a simpler version for small icons.
 
+[1.0.1]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.1
 [1.0.0]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.0
