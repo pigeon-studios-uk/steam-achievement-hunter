@@ -8,3 +8,42 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Minor** versions add features.
 - **Patch** versions fix bugs only.
 
+## [1.0.0] - 2026-12-06
+
+The first release: see, sort and manage your Steam achievements across your whole library, with no sign-in.
+
+### Highlights
+
+- Your whole library and your progress straight away, read from Steam on your PC.
+- **Next easiest**, **Goals**, **Statistics** and **Compare** with a friend on the Progress page.
+- Safe by default: a viewer until you turn on editing, with a backup before every save.
+- Achievement alerts while the app runs, without touching the game.
+- 14 languages, dark and light themes.
+
+### Added
+
+- Your library, with each game's achievements, unlock dates and how many players have them.
+- Progress for every game straight away, with no setup: read from Steam on your PC, then from your public Steam profile in the background. If your game details aren't public, the app notices (Steam then lists every achievement as locked) and keeps the progress from your PC instead of showing 0 everywhere.
+- Editing achievements and stats, with a backup before every save and a check with Steam that the save worked.
+- Achievements that count progress (like 0/8) can be unlocked too. Some games only let Steam unlock these once the count is full, so the app fills the count for you. Steam never locks them again, and the app says so.
+- A Legal tab with the Licence, the Terms of Use and Disclaimer, the Privacy Notice and the third-party notices in full, the same as on pigeonstudios.co.uk. The welcome links to them too.
+- A Safety tab in Settings. The app starts as a viewer: changing achievements needs Editing turned on, and changing stats needs Advanced editing too.
+- Unlocking several games from a queue you can pause and continue. Multiplayer and VAC games are left out, and their own page warns you.
+- Sorting, filters, favourites and links to guides.
+- Dark and light themes, in 14 languages: English, German, Spanish, French, Italian, Polish, Brazilian Portuguese, Russian, Ukrainian, Turkish, Simplified Chinese, Traditional Chinese, Japanese and Korean. On first run the app uses Windows' language if it has it. Changing the language takes effect straight away, including numbers, dates and the font for Chinese, Japanese and Korean, and every message from Steam is translated.
+- **Help translate** in Settings → Credits, for anyone who spots something that reads oddly. Translators who help are listed there.
+- A link on Home to your Steam profile, so you can check your progress there yourself.
+- A profile header on Home: your picture, name and Steam level, achievements unlocked, average completion, perfect games and games in progress.
+- A Progress page. **Statistics** shows your unlocks by month, how far through your games you are, and your rarest achievements. **Next easiest** lists the locked achievements the most players have, across all your games, with a search and filters for installed games and how far through a game you are.
+- A **Notes and guides** tab in each game: your own notes, saved as you type, and Steam's guides for the game with a search.
+- **Goals** on the Progress page: finish a game, unlock a number of achievements this week, month or year (optionally only rare ones), or your own list of achievements from any games. Add to them with **Make it a goal** on a game, or **Add to a list** on selected achievements and in Next easiest.
+- **Compare** on the Progress page: pick a friend, or paste a profile link, and see the games you both have side by side, with each game's achievements in two columns. Their game details need to be public.
+- **Achievement alerts**: a Windows notification when you unlock an achievement while the app is running, read from Steam's files on your PC without touching the game. Optionally keep the app in the tray when you close it, and start it with Windows. Opening the app again brings back the one already running.
+- Export every achievement the app knows about to CSV or JSON, and save a **progress card** picture to share (it's copied too, so you can paste it into a chat).
+- A new loading screen showing each real step, your Steam name and picture, and a clear fix when something's wrong: Get Steam, Open Steam (the app carries on by itself once Steam is ready), Check for updates, or Try again and Copy details.
+- A daily check for new versions, which you can turn off in Settings.
+- New settings: start on Home or the last game, dates and numbers like the language or like Windows, how many backups to keep, and the pause between queued games.
+- Settings tabs for Steam (your account, whether your game details are public, check progress again), Data (backups per game, clear pictures or progress, export everything, reset settings), Updates (with these release notes) and Credits.
+- The trophy-and-crosshair logo, sharp at every size, with a simpler version for small icons.
+
+[1.0.0]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.0
