@@ -1,12 +1,12 @@
 # Free App Licence (EULA)
 
-First published 5 December 2026 · Last updated 5 December 2026
+First published 5 December 2026 · Last updated 6 December 2026
 
 This copy comes with Steam Achievement Hunter. The version on our website is the one that applies if the two ever differ, and lists every earlier version.
 
 This licence is a legal agreement between you and us about our free desktop apps that we release as ready-made programs, without their source code. It covers the apps listed in section 2. Please read it before you install or use one. By installing or using an app, you accept this licence; if you don't accept it, don't install or use the app. Nothing in this licence affects your statutory rights as a consumer. Our free releases that come with their source code are covered by the LICENSE file in each repository instead, and the assets we sell are covered by our [Digital Product Licence](https://pigeonstudios.co.uk/legal/licence/).
 
-This is the first version of this licence.
+This version adds the free advice services in Scotland and Northern Ireland, and a Welsh-speaking line, to section 11, says what happens if we can't resolve a complaint, and makes clear in section 12 that an App that shows this licence shows it in full, in English.
 
 ## 1. Who we are
 
@@ -81,7 +81,7 @@ If you use an App for a business, to the extent the law allows, we aren't liable
 
 ## 11. Problems, complaints and security
 
-To report a bug, ask for help or make a complaint, email pigeon@pigeonstudios.co.uk (put the App's name in the subject) or ask in our [Discord server](https://discord.gg/2NFVWEUmDF). We'll acknowledge a complaint within 5 working days, aim to resolve it within 14 days, and tell you the outcome in writing. You can also get free, impartial advice from Citizens Advice ([citizensadvice.org.uk](https://www.citizensadvice.org.uk/), or 0808 223 1133).
+To report a bug, ask for help or make a complaint, email pigeon@pigeonstudios.co.uk (put the App's name in the subject) or ask in our [Discord server](https://discord.gg/2NFVWEUmDF). We'll acknowledge a complaint within 5 working days, aim to resolve it within 14 days, and tell you the outcome in writing. If we can't resolve your complaint, we'll tell you so and explain any other options you have. You can also get free, impartial advice: in England and Wales from Citizens Advice ([citizensadvice.org.uk/consumer](https://www.citizensadvice.org.uk/consumer/), 0808 223 1133, or 0808 223 1144 for a Welsh-speaking adviser), in Scotland from [Advice Direct Scotland](https://www.consumeradvice.scot) (0808 164 6000), and in Northern Ireland from [Consumerline](https://www.nidirect.gov.uk/contact-consumerline-to-make-a-complaint-or-ask-for-advice) (0300 123 6262). Our [Your Statutory Rights](https://pigeonstudios.co.uk/legal/your-rights/) page explains your other options.
 
 If you find a security problem in an App, please tell us privately by email, not in public, and give us a reasonable chance to fix it before you share it.
 
@@ -93,7 +93,7 @@ If you find a security problem in an App, please tell us privately by email, not
 - **Waiver.** If we don't insist on something straight away, we can still insist on it later.
 - **Transfer.** We may transfer our rights and obligations under this licence to someone who takes over an App, and we'll tell you if we do; this won't reduce your rights. You may not transfer yours.
 - **Third parties.** Nobody other than you and us has any right to enforce this licence, under the Contracts (Rights of Third Parties) Act 1999 or otherwise.
-- **Language.** This licence is in English. Any translation, including a summary inside an App, is for convenience only.
+- **Language.** This licence is in English, and an App that shows it shows it in full, in English, whatever language the App is set to. Any translation of it is for convenience only.
 
 ## 13. Law and courts
 

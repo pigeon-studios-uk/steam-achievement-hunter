@@ -1,12 +1,12 @@
 # Steam Achievement Hunter Terms of Use and Disclaimer
 
-First published 5 December 2026 · Last updated 5 December 2026
+First published 5 December 2026 · Last updated 6 December 2026
 
 This copy comes with the app. The version on our website is the one that applies if the two ever differ, and lists every earlier version.
 
 These terms apply when you use Steam Achievement Hunter ("the app"), our free Windows app that shows your Steam achievements and stats and, if you turn editing on, lets you change them. Please read them, and especially section 5 on the risks, before you change anything. The app asks you to accept these terms the first time you open it; if you don't accept them, don't use it. Nothing in these terms affects your statutory rights as a consumer. The [Free App Licence](https://pigeonstudios.co.uk/legal/app-licence/) also applies, and says what you may do with the app itself. How the app handles information is explained in the [Steam Achievement Hunter Privacy Notice](https://pigeonstudios.co.uk/legal/achievement-hunter-privacy/).
 
-This is the first version of these terms.
+This version makes clear in section 11 that the app shows these terms in full, in English.
 
 ## 1. Who we are
 
@@ -81,6 +81,6 @@ We may change these terms, for example when the app or Steam changes. We'll post
 
 ## 11. Law and courts
 
-These terms are governed by the law of England and Wales, and section 13 of the Free App Licence applies to any dispute about them. These terms are in English; any translation, including the summary inside the app, is for convenience only.
+These terms are governed by the law of England and Wales, and section 13 of the Free App Licence applies to any dispute about them. These terms are in English, and the app shows them in full, in English, in **Settings → Legal**, whatever language it's set to. Any translation of them is for convenience only.
 
 [Open on our website](https://pigeonstudios.co.uk/legal/achievement-hunter-terms/)

@@ -21,6 +21,7 @@
     <a href="#is-it-safe">Is it safe?</a> ·
     <a href="#getting-started">Get started</a> ·
     <a href="#faq">FAQ</a> ·
+    <a href="https://pigeonstudios.co.uk/apps/steam-achievement-hunter/">Website</a> ·
     <a href="https://github.com/pigeon-studios-uk/steam-achievement-hunter/blob/main/CHANGELOG.md">Changelog</a> ·
     <a href="https://discord.gg/2NFVWEUmDF">Support</a>
   </p>
@@ -129,7 +130,7 @@ When editing is on:
 
 **Changing achievements carries a risk, and it's yours.** Some games, anti-cheat systems and achievement sites may penalise it, up to a ban, and no change is guaranteed to be safe. Friends and achievement sites can see unlocks, even if you lock them again. Locking an achievement erases its unlock date, and backups can't bring that back. Leave VAC and competitive games alone. The [Terms of Use and Disclaimer](https://pigeonstudios.co.uk/legal/achievement-hunter-terms/) has the full list.
 
-**About the download.** The app isn't code-signed, so Windows SmartScreen may warn the first time you run it (see [Getting started](#getting-started)). Every release publishes the file's SHA-256 so you can check your copy is the real one. Only download it from [this repository's releases](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest) or [pigeonstudios.co.uk](https://pigeonstudios.co.uk/).
+**About the download.** The app isn't code-signed, so Windows SmartScreen may warn the first time you run it (see [Getting started](#getting-started)). Every release publishes the file's SHA-256, so you can check your copy is the real one, and links its [VirusTotal](https://www.virustotal.com/) scan, so you can see what some 70 antivirus engines make of that exact file. New, unsigned apps like this one often get one or two false alarms there. Only download it from [this repository's releases](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest) or [its page on our website](https://pigeonstudios.co.uk/apps/steam-achievement-hunter/).
 
 ## Requirements
 
@@ -163,6 +164,8 @@ Get-FileHash .\SteamAchievementHunter.exe -Algorithm SHA256
 ```
 
 The hash it prints should match the one on the release page exactly. If it doesn't, delete the file and download it again from this page.
+
+The release page also links the file's VirusTotal scan. VirusTotal finds a scan by this same hash, so you can also paste the hash into [virustotal.com](https://www.virustotal.com/) yourself.
 
 </details>
 
