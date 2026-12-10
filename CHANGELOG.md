@@ -8,6 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Minor** versions add features.
 - **Patch** versions fix bugs only.
 
+## [1.2.2] - 2026-12-10
+
+A small fix to the Progress page straight after the app opens.
+
+### Fixed
+
+- Straight after the app opens, the Progress page says it's still loading from Steam, instead of showing 0 for a moment.
+
 ## [1.2.1] - 2026-12-10
 
 A small fix to clearing your saved progress, and an updated Privacy Notice.
@@ -117,6 +125,7 @@ The first release: see, sort and manage your Steam achievements across your whol
 - Settings tabs for Steam (your account, whether your game details are public, check progress again), Data (backups per game, clear pictures or progress, export everything, reset settings), Updates (with these release notes) and Credits.
 - The trophy-and-crosshair logo, sharp at every size, with a simpler version for small icons.
 
+[1.2.2]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.2
 [1.2.1]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.1
 [1.2.0]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.0
 [1.1.0]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.1.0

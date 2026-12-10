@@ -88,7 +88,7 @@ It starts as a viewer and changes nothing. If you want to, you can turn on editi
 - **Export** everything to CSV or JSON, and save a **progress card** picture to share (it's copied too, so you can paste it into a chat).
 - **Dark and light themes**, in **14 languages**.
 - **Keyboard shortcuts** for search, saving, favourites and more.
-- **One file**, nothing to install, and a daily check for new versions that you can turn off.
+- **One file**, nothing to install, a daily check for new versions that you can turn off, and **Update now** to update in one click.
 
 <table>
   <tr>
@@ -101,15 +101,11 @@ It starts as a viewer and changes nothing. If you want to, you can turn on editi
   </tr>
   <tr>
     <td width="50%"><img src=".github/screenshots/statistics.png" alt="Statistics: unlocks by month, how far through your games you are, and your rarest achievements" /></td>
-    <td width="50%" valign="top">
-      <br />
-      <strong>Statistics</strong> shows your unlocks by month, how far through your games you are, and your rarest achievements, using Valve's public statistics.<br /><br />
-      The whole app is in dark and light, and follows your language for numbers, dates and the font.
-    </td>
+    <td width="50%"><img src=".github/screenshots/history.png" alt="History: a calendar of the last year shaded by unlocks each day, above a timeline of recent unlocks with their times" /></td>
   </tr>
   <tr>
-    <td align="center"><sub>Statistics</sub></td>
-    <td></td>
+    <td align="center"><sub>Statistics: unlocks by month, how far through your games you are, and your rarest achievements</sub></td>
+    <td align="center"><sub>History: a calendar of your year, and every unlock with its date and time</sub></td>
   </tr>
 </table>
 
@@ -146,7 +142,7 @@ For the fullest progress, set your Steam **game details** to public (Steam → y
 
 ## Getting started
 
-1. **Download** `SteamAchievementHunter-<version>.exe`, such as `SteamAchievementHunter-1.2.1.exe`, from the [latest release](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest). Put it anywhere you like, such as a folder in Documents.
+1. **Download** `SteamAchievementHunter-<version>.exe`, such as `SteamAchievementHunter-1.2.2.exe`, from the [latest release](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest). Put it anywhere you like, such as a folder in Documents.
 2. **Open Steam** and sign in, if it isn't already.
 3. **Run the app.** If Windows SmartScreen says it "protected your PC", choose **More info**, then **Run anyway**. You'll only see this the first time.
 4. **Read the welcome** and accept the terms. The app then finds Steam and loads your library, showing each step as it goes.
@@ -161,7 +157,7 @@ That's it: your progress fills in as it loads.
 Each release lists the `.exe`'s SHA-256, and includes it as a `.sha256` file with the same name. In PowerShell, in the folder you downloaded to, with your version's number:
 
 ```powershell
-Get-FileHash .\SteamAchievementHunter-1.2.1.exe -Algorithm SHA256
+Get-FileHash .\SteamAchievementHunter-1.2.2.exe -Algorithm SHA256
 ```
 
 The hash it prints should match the one on the release page exactly. If it doesn't, delete the file and download it again from this page.
