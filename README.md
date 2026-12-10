@@ -145,7 +145,7 @@ For the fullest progress, set your Steam **game details** to public (Steam → y
 
 ## Getting started
 
-1. **Download** `SteamAchievementHunter.exe` from the [latest release](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest). Put it anywhere you like, such as a folder in Documents.
+1. **Download** `SteamAchievementHunter-<version>.exe`, such as `SteamAchievementHunter-1.1.0.exe`, from the [latest release](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest). Put it anywhere you like, such as a folder in Documents.
 2. **Open Steam** and sign in, if it isn't already.
 3. **Run the app.** If Windows SmartScreen says it "protected your PC", choose **More info**, then **Run anyway**. You'll only see this the first time.
 4. **Read the welcome** and accept the terms. The app then finds Steam and loads your library, showing each step as it goes.
@@ -157,10 +157,10 @@ That's it: your progress fills in as it loads.
 
 <br />
 
-Each release lists the `.exe`'s SHA-256, and includes it as `SteamAchievementHunter.exe.sha256`. In PowerShell, in the folder you downloaded to:
+Each release lists the `.exe`'s SHA-256, and includes it as a `.sha256` file with the same name. In PowerShell, in the folder you downloaded to, with your version's number:
 
 ```powershell
-Get-FileHash .\SteamAchievementHunter.exe -Algorithm SHA256
+Get-FileHash .\SteamAchievementHunter-1.1.0.exe -Algorithm SHA256
 ```
 
 The hash it prints should match the one on the release page exactly. If it doesn't, delete the file and download it again from this page.
@@ -282,7 +282,7 @@ Please share the link to this page, not the file. That way everyone gets the rea
 
 1. Turn off **Start with Windows** in Settings → Tray, if you turned it on.
 2. Close the app: right-click its tray icon and quit, if it's in the tray.
-3. Delete `SteamAchievementHunter.exe`.
+3. Delete the `SteamAchievementHunter` `.exe` you downloaded.
 4. To remove everything it kept, delete `%LOCALAPPDATA%\SteamAchievementHunter`. Settings → Data → **Open folder** takes you there.
 
 ## Support
