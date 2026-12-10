@@ -146,7 +146,7 @@ For the fullest progress, set your Steam **game details** to public (Steam → y
 
 ## Getting started
 
-1. **Download** `SteamAchievementHunter-<version>.exe`, such as `SteamAchievementHunter-1.2.0.exe`, from the [latest release](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest). Put it anywhere you like, such as a folder in Documents.
+1. **Download** `SteamAchievementHunter-<version>.exe`, such as `SteamAchievementHunter-1.2.1.exe`, from the [latest release](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest). Put it anywhere you like, such as a folder in Documents.
 2. **Open Steam** and sign in, if it isn't already.
 3. **Run the app.** If Windows SmartScreen says it "protected your PC", choose **More info**, then **Run anyway**. You'll only see this the first time.
 4. **Read the welcome** and accept the terms. The app then finds Steam and loads your library, showing each step as it goes.
@@ -161,7 +161,7 @@ That's it: your progress fills in as it loads.
 Each release lists the `.exe`'s SHA-256, and includes it as a `.sha256` file with the same name. In PowerShell, in the folder you downloaded to, with your version's number:
 
 ```powershell
-Get-FileHash .\SteamAchievementHunter-1.2.0.exe -Algorithm SHA256
+Get-FileHash .\SteamAchievementHunter-1.2.1.exe -Algorithm SHA256
 ```
 
 The hash it prints should match the one on the release page exactly. If it doesn't, delete the file and download it again from this page.

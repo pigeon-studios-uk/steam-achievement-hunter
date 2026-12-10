@@ -1,12 +1,12 @@
 # Steam Achievement Hunter Privacy Notice
 
-First published 5 December 2026 · Last updated 6 December 2026
+First published 5 December 2026 · Last updated 10 December 2026
 
 This copy comes with the app. The version on our website is the one that applies if the two ever differ, and lists every earlier version.
 
 This notice explains how Steam Achievement Hunter ("the app"), our free Windows app for Steam achievements, handles information. It sits under our main [Privacy Policy](https://pigeonstudios.co.uk/legal/privacy/), which covers our website, our Discord server, and anything you send us. The short version: the app doesn't send us anything. What it keeps stays on your PC, and what it sends goes straight from your PC to Steam or GitHub.
 
-This version adds what the app's Progress page uses: your notes on each game, your goals, the details of each achievement in your saved progress, your Steam level, and how many players have each achievement, read from Steam's public statistics. It also covers comparing your progress with someone else's (section 4), and the app's tray icon, achievement alerts and Start with Windows (section 3).
+This version, for app version 1.2.0, adds the copy of your game list that the app keeps so it opens straight away (section 3), and downloading a new version from GitHub when you choose Update now (sections 3 and 4).
 
 ## 1. Who we are
 
@@ -17,7 +17,7 @@ The app is made by the sole trader who trades as Pigeon Studios ("we", "us", "ou
 - The app has no accounts, no ads, no analytics and no tracking, and it never sends anything to us.
 - It never asks for, reads or stores your Steam password, and needs no Steam Web API key.
 - It keeps your settings, backups and saved progress in one folder on your PC, which you can open, export or delete from Settings → Data.
-- It talks to Steam (on your PC and on Steam's websites) to show and change your achievements, and to GitHub once a day to check for updates, which you can turn off.
+- It talks to Steam (on your PC and on Steam's websites) to show and change your achievements, and to GitHub to check for updates once a day, which you can turn off, and to download one when you choose.
 
 Because none of it reaches us, we don't hold or process personal data from the app, and we aren't the controller of the files it keeps on your PC: you are, and they never leave your control. Valve and GitHub are responsible for what they receive, under their own policies (section 5).
 
@@ -29,12 +29,15 @@ Everything is in `%LOCALAPPDATA%\SteamAchievementHunter`:
 |---|---|---|
 | **Backups:** your Steam ID, and each game's achievements and stats, written before every save | So you can restore a game to how it was | The newest 20 for each game (you can choose 5 to 100 in Settings); older ones are deleted |
 | **Saved progress:** how many achievements you have in each game, and each achievement's name, description, picture address, and whether and when you unlocked it | So your progress and statistics show straight away next time | Until you clear it in Settings → Data |
+| **Your game list:** your Steam ID, and the games in your Steam library with their names, whether they have achievements, whether Steam lists them as multiplayer or VAC-protected, and how many achievements you have in each | So the app opens straight away next time, while it checks Steam for changes | Replaced each time the app reads your library; until you clear saved progress in Settings → Data |
 | **Notes:** what you type in a game's Notes and guides tab | So they're there next time | Until you delete the text or the folder |
 | **Goals:** the goals and lists you make on the Progress page, with the games and achievements in them | So you can follow your progress towards them | Until you delete a goal, or the folder |
 | **Achievement percentages:** how many Steam players have each achievement, for each of your games | So the Progress page can show your rarest and easiest achievements without asking again | Replaced after 14 days; until you delete the folder |
 | **The queue:** the games you've chosen to unlock several at once, and the results | So you can pause and carry on later | Until you start a new list |
 | **Settings:** theme, language, safety choices, favourite games, the last game you opened, and when updates were last checked | So the app remembers your choices | Until you reset or delete them |
 | **Pictures:** game and achievement pictures, and your Steam profile picture | So they load faster | Until you clear them in Settings → Data |
+
+When you choose Update now, the new version is downloaded next to the app, in a file ending in `.download`, and checked against the checksum published with it. It then takes the app's place, and the old version is kept in a file ending in `.old` until the new one has started, when both files are deleted. If the check fails, the download is deleted and nothing changes.
 
 If you export a report, export your achievements as CSV or JSON, save a progress card picture, or use Export everything, the file is saved where you choose. Saving a progress card also copies the picture to your clipboard, so you can paste it. The card shows your Steam name, profile picture, level and figures, so think before you post it.
 
@@ -55,7 +58,7 @@ The app connects only to these services, directly from your PC. Each one sees yo
 - **Comparing with someone (steamcommunity.com).** On the Progress page's Compare tab you can pick a friend, or paste a link to someone's profile, to see the games you both have side by side. The app then reads that person's public Steam Community pages in the same way as yours: their profile, and the achievements page for each of your games. Their Steam ID is in each address, and Steam sees which pages were read. It only works if their game details are public. Nothing about them is saved: it's gone when you close the app or pick someone else.
 - **Steam's public statistics (api.steampowered.com).** To show how many players have each achievement, the app asks Steam for each of your games' achievement percentages. Only the game's number is sent; no key, no sign-in, and nothing about your account, though Steam can see which games were asked about from your IP address.
 - **Steam's picture servers (steamstatic.com).** To download game and achievement pictures. They see which pictures were asked for.
-- **GitHub (api.github.com).** Once a day, and when you press Check now, the app asks GitHub for the newest version of the app. GitHub sees your IP address and the app's version, and nothing about your Steam account. You can turn the daily check off in Settings → Updates.
+- **GitHub (api.github.com and github.com).** Once a day, and when you press Check now, the app asks GitHub for the newest version of the app. GitHub sees your IP address and the app's version, and nothing about your Steam account. You can turn the daily check off in Settings → Updates. When you choose Update now, the app downloads the new version and its checksum from the release page on GitHub, which hands the download to GitHub's own file servers. GitHub sees the same, and which version was downloaded. Nothing is downloaded or installed unless you choose Update now.
 - **Links you open.** Buttons such as Guide, Open guides, Open profile, Website and Discord open the page in your web browser. A guide search puts the game, and the achievement name or the words you searched for, in the web address.
 
 The app sends nothing to us, and to nobody else.
