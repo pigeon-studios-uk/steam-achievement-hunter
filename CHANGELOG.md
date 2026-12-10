@@ -8,6 +8,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Minor** versions add features.
 - **Patch** versions fix bugs only.
 
+## [1.2.0] - 2026-12-10
+
+The app can update itself, starts straight away with your library from last time, has a History tab of every unlock, and keeps hidden achievements blurred until you want to see them.
+
+### Added
+
+- **Update now** updates the app from inside it: it downloads the new version, checks it against the SHA-256 published with the release, puts it in place of the old one and restarts. Your settings and saved progress stay as they were. If it can't, for example when the app's folder can't be written to, it offers the download page instead. This works from this version on, so download this one as before.
+- Instant start: after the first time, your library from last time shows straight away, while the app checks Steam for changes behind it.
+- A **History** tab on the Progress page: a calendar of your last year, shaded by how many achievements you unlocked each day, and a timeline of every unlock with its date and time. Pick a day to see just that day.
+- Hidden achievements you don't have yet are blurred until you point at them, so they don't spoil the game. You can turn this off in Settings → General.
+
+### Fixed
+
+- Achievement icons show for newer games. Steam no longer keeps their icons at the address the app used.
+- Settings → Updates shows this version's release notes, instead of an empty heading.
+
 ## [1.1.0] - 2026-12-10
 
 The loading screen says what it's reading, the update popup only shows when there's something new, and downloads carry their version.
@@ -89,6 +105,7 @@ The first release: see, sort and manage your Steam achievements across your whol
 - Settings tabs for Steam (your account, whether your game details are public, check progress again), Data (backups per game, clear pictures or progress, export everything, reset settings), Updates (with these release notes) and Credits.
 - The trophy-and-crosshair logo, sharp at every size, with a simpler version for small icons.
 
+[1.2.0]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.0
 [1.1.0]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.1.0
 [1.0.2]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.2
 [1.0.1]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.0.1

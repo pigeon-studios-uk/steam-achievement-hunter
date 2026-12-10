@@ -63,8 +63,8 @@ It starts as a viewer and changes nothing. If you want to, you can turn on editi
 
 ### See everything
 
-- **Your library at a glance.** Every game with its achievements, unlock dates, and how many players have each one. Sort, filter, search and favourite your games.
-- **Progress straight away.** Read from Steam on your PC, then from your public profile in the background. If your game details are private, the app notices and keeps the progress from your PC instead of showing 0 everywhere.
+- **Your library at a glance.** Every game with its achievements, unlock dates, and how many players have each one. Sort, filter, search and favourite your games. Hidden achievements you don't have yet stay blurred until you point at them, so they don't spoil anything.
+- **Progress straight away.** Read from Steam on your PC, then from your public profile in the background. After the first time, your library from last time shows at once while the app checks for changes. If your game details are private, the app notices and keeps the progress from your PC instead of showing 0 everywhere.
 - **Your profile on Home.** Your picture, name and Steam level, achievements unlocked, average completion, perfect games, games in progress, and the games closest to done.
 - **Notes and guides.** Keep your own notes on each game, and search Steam's community guides for it. Every achievement has a **Guide** button.
 
@@ -72,6 +72,7 @@ It starts as a viewer and changes nothing. If you want to, you can turn on editi
 
 - **Next easiest.** The locked achievements the most players already have, across every game you own, with filters for installed games and how far through a game you are.
 - **Statistics.** Your unlocks month by month, how far through your games you are, and your rarest achievements.
+- **History.** A calendar of your last year of unlocks and a timeline of every unlock with its date and time. Pick a day to see just that day.
 - **Goals.** Finish a game, unlock a number of achievements this week, month or year (optionally only rare ones), or build your own list from any games.
 - **Compare.** Pick a friend, or paste a profile link, and see the games you both have side by side.
 - **Achievement alerts.** A Windows notification when you unlock something while the app is running. It only reads Steam's files on your PC and never touches the game.
@@ -145,7 +146,7 @@ For the fullest progress, set your Steam **game details** to public (Steam → y
 
 ## Getting started
 
-1. **Download** `SteamAchievementHunter-<version>.exe`, such as `SteamAchievementHunter-1.1.0.exe`, from the [latest release](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest). Put it anywhere you like, such as a folder in Documents.
+1. **Download** `SteamAchievementHunter-<version>.exe`, such as `SteamAchievementHunter-1.2.0.exe`, from the [latest release](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest). Put it anywhere you like, such as a folder in Documents.
 2. **Open Steam** and sign in, if it isn't already.
 3. **Run the app.** If Windows SmartScreen says it "protected your PC", choose **More info**, then **Run anyway**. You'll only see this the first time.
 4. **Read the welcome** and accept the terms. The app then finds Steam and loads your library, showing each step as it goes.
@@ -160,7 +161,7 @@ That's it: your progress fills in as it loads.
 Each release lists the `.exe`'s SHA-256, and includes it as a `.sha256` file with the same name. In PowerShell, in the folder you downloaded to, with your version's number:
 
 ```powershell
-Get-FileHash .\SteamAchievementHunter-1.1.0.exe -Algorithm SHA256
+Get-FileHash .\SteamAchievementHunter-1.2.0.exe -Algorithm SHA256
 ```
 
 The hash it prints should match the one on the release page exactly. If it doesn't, delete the file and download it again from this page.
@@ -172,7 +173,7 @@ The release page also links the file's VirusTotal scan. VirusTotal finds a scan 
 ## Using it
 
 - **Home** shows your profile, totals and the games closest to done. Pick any game on the left to see its achievements.
-- **Progress** has four tabs: **Statistics**, **Next easiest**, **Goals** and **Compare**. **Export** and **Progress card** are at the top.
+- **Progress** has five tabs: **Statistics**, **History**, **Next easiest**, **Goals** and **Compare**. **Export** and **Progress card** are at the top.
 - **Queue** unlocks several games, one at a time. It needs **Editing** turned on.
 - **Settings** has General, Steam, Tray, Safety, Data, Updates, Credits, Legal, About and Shortcuts.
 
@@ -199,7 +200,7 @@ Hold <kbd>Ctrl</kbd> or <kbd>Shift</kbd> and click to pick several achievements.
 
 The app checks once a day and tells you when there's a new version. You can also check now in Settings → Updates, which shows these release notes too.
 
-To update, download the new `.exe` from the [latest release](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest) and replace the old one. Your settings, backups, goals and notes are kept, because they live in their own folder. Read the [changelog](https://github.com/pigeon-studios-uk/steam-achievement-hunter/blob/main/CHANGELOG.md) for what's new, and especially any **Upgrade notes** on a major version.
+Choose **Update now** and the app downloads the new version, checks it against the SHA-256 published with the release, swaps it in and restarts. If it can't replace its own file (for example in a folder only an administrator can change), it opens the download page instead. Versions before 1.2.0 don't have **Update now**: download the new `.exe` from the [latest release](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest) and replace the old one. Either way, your settings, backups, goals and notes are kept, because they live in their own folder. Read the [changelog](https://github.com/pigeon-studios-uk/steam-achievement-hunter/blob/main/CHANGELOG.md) for what's new, and especially any **Upgrade notes** on a major version.
 
 Don't want the daily check? Turn it off in Settings → Updates.
 
