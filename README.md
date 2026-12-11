@@ -57,7 +57,7 @@ Steam keeps your achievements one game at a time. Steam Achievement Hunter puts 
 
 It reads everything from the Steam app on your PC and your public Steam profile, so there's nothing to set up. You don't sign in, and it never asks for your password or a Steam Web API key. Open it and your progress is there.
 
-It starts as a viewer and changes nothing. If you want to, you can turn on editing to lock and unlock achievements, with a backup before every save. It's free, made by [Pigeon Studios](https://pigeonstudios.co.uk/), a small independent studio in the UK.
+It starts as a viewer and changes nothing. If you want to, you can turn on editing to lock and unlock achievements, with a backup before every save, or idle your games so Steam counts the hours. It's free, made by [Pigeon Studios](https://pigeonstudios.co.uk/), a small independent studio in the UK.
 
 ## Features
 
@@ -76,6 +76,13 @@ It starts as a viewer and changes nothing. If you want to, you can turn on editi
 - **Goals.** Finish a game, unlock a number of achievements this week, month or year (optionally only rare ones), or build your own list from any games.
 - **Compare.** Pick a friend, or paste a profile link, and see the games you both have side by side.
 - **Achievement alerts.** A Windows notification when you unlock something while the app is running. It only reads Steam's files on your PC and never touches the game.
+
+### Idle
+
+- **Idle your games.** Flip the switch at the top of the sidebar from Achievements to Idle, then click games to have Steam count them as played, without opening them. Shift-click adds a range, and quick picks add games played under an hour, games never played, or your favourites.
+- **Targets.** Give each game a number of hours, counted from now or as its total on Steam, and it stops by itself when it gets there.
+- **More than Steam's 32.** Steam counts 32 games at once; add more and they wait their turn.
+- **Steps aside for you.** Start a game you're idling and the real game takes over, then idling carries on when you close it. Pause everything while you play, or idle only between set times. The list is kept, and can start again with Start with Windows.
 
 ### Manage, carefully
 
@@ -107,6 +114,12 @@ It starts as a viewer and changes nothing. If you want to, you can turn on editi
     <td align="center"><sub>Statistics: unlocks by month, how far through your games you are, and your rarest achievements</sub></td>
     <td align="center"><sub>History: a calendar of your year, and every unlock with its date and time</sub></td>
   </tr>
+  <tr>
+    <td colspan="2" align="center"><img src=".github/screenshots/idle.png" width="60%" alt="Idle: the switch at the top of the sidebar set to Idle, each game's playtime in the list, and quick picks for games played under an hour, never played, or favourites" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><sub>Idle: click games in your list and Steam counts the hours, up to a target you set</sub></td>
+  </tr>
 </table>
 
 ## Is it safe?
@@ -127,6 +140,8 @@ When editing is on:
 
 **Changing achievements carries a risk, and it's yours.** Some games, anti-cheat systems and achievement sites may penalise it, up to a ban, and no change is guaranteed to be safe. Friends and achievement sites can see unlocks, even if you lock them again. Locking an achievement erases its unlock date, and backups can't bring that back. Leave VAC and competitive games alone. The [Terms of Use and Disclaimer](https://pigeonstudios.co.uk/legal/achievement-hunter-terms/) has the full list.
 
+**Idling adds real playtime.** Steam shows you as playing, your friends may see it, and the hours count on your profile, in reviews you write, and when you ask Steam for a refund. Some games and publishers may see idled hours as against their rules, and hours can't be taken off once Steam has counted them. Don't use it to win rewards or rankings you aren't entitled to. Section 5 of the [Terms of Use](https://pigeonstudios.co.uk/legal/achievement-hunter-terms/) has more.
+
 **About the download.** The app isn't code-signed, so Windows SmartScreen may warn the first time you run it (see [Getting started](#getting-started)). Every release publishes the file's SHA-256, so you can check your copy is the real one, and links its [VirusTotal](https://www.virustotal.com/) scan, so you can see what some 70 antivirus engines make of that exact file. New, unsigned apps like this one often get one or two false alarms there. Only download it from [this repository's releases](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest) or [its page on our website](https://pigeonstudios.co.uk/apps/steam-achievement-hunter/).
 
 ## Requirements
@@ -142,7 +157,7 @@ For the fullest progress, set your Steam **game details** to public (Steam → y
 
 ## Getting started
 
-1. **Download** `SteamAchievementHunter-<version>.exe`, such as `SteamAchievementHunter-1.2.2.exe`, from the [latest release](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest). Put it anywhere you like, such as a folder in Documents.
+1. **Download** `SteamAchievementHunter-<version>.exe`, such as `SteamAchievementHunter-1.3.0.exe`, from the [latest release](https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/latest). Put it anywhere you like, such as a folder in Documents.
 2. **Open Steam** and sign in, if it isn't already.
 3. **Run the app.** If Windows SmartScreen says it "protected your PC", choose **More info**, then **Run anyway**. You'll only see this the first time.
 4. **Read the welcome** and accept the terms. The app then finds Steam and loads your library, showing each step as it goes.
@@ -157,7 +172,7 @@ That's it: your progress fills in as it loads.
 Each release lists the `.exe`'s SHA-256, and includes it as a `.sha256` file with the same name. In PowerShell, in the folder you downloaded to, with your version's number:
 
 ```powershell
-Get-FileHash .\SteamAchievementHunter-1.2.2.exe -Algorithm SHA256
+Get-FileHash .\SteamAchievementHunter-1.3.0.exe -Algorithm SHA256
 ```
 
 The hash it prints should match the one on the release page exactly. If it doesn't, delete the file and download it again from this page.
@@ -171,7 +186,8 @@ The release page also links the file's VirusTotal scan. VirusTotal finds a scan 
 - **Home** shows your profile, totals and the games closest to done. Pick any game on the left to see its achievements.
 - **Progress** has five tabs: **Statistics**, **History**, **Next easiest**, **Goals** and **Compare**. **Export** and **Progress card** are at the top.
 - **Queue** unlocks several games, one at a time. It needs **Editing** turned on.
-- **Settings** has General, Steam, Tray, Safety, Data, Updates, Credits, Legal, About and Shortcuts.
+- **Idle**: the switch at the top of the sidebar. In Idle, clicking a game in the list idles it, and the page shows what's idling, each game's target, and what's waiting.
+- **Settings** has General, Steam, Tray, Idle, Safety, Data, Updates, Credits, Legal, About and Shortcuts.
 
 **Achievement alerts and the tray.** In Settings → Tray, turn on **Keep running in the tray** so closing the window keeps the app in the notification area. Then **Achievement alerts** tells you about new unlocks, and **Start with Windows** starts it there when you sign in. Right-click the tray icon to quit.
 
@@ -218,7 +234,7 @@ It talks only to:
 
 | Who | Why |
 |---|---|
-| Steam on your PC | To read and save achievements. Opening a game may show you as playing it |
+| Steam on your PC | To read and save achievements, and to idle games. Opening or idling a game shows you as playing it |
 | Steam Community | Your public profile, games list and achievement pages, and a friend's when you compare |
 | Steam's public statistics and picture servers | How many players have each achievement, and game pictures. Nothing about your account is sent |
 | GitHub | Once a day, to check for a new version (you can turn this off) |
@@ -265,6 +281,9 @@ Mostly. Every save makes a backup you can restore from the game's page. Backups 
 
 **Why does Steam show me playing a game I haven't opened?**
 To read or change a game's achievements, the app opens it through Steam briefly, so Steam may show you as playing it and add a little playtime.
+
+**Does idling need my password, or start the games?**
+No. It uses the Steam app you're already signed in to, and the games themselves are never started or changed. Each idled game has a small helper that tells Steam it's running.
 
 **Does it work on Mac, Linux or the Steam Deck?**
 No. It's a Windows app and needs the Windows Steam app.

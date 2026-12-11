@@ -8,6 +8,25 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Minor** versions add features.
 - **Patch** versions fix bugs only.
 
+## [1.3.0] - 2026-12-11
+
+Idle your games so Steam counts the hours, with a target for each, a queue past Steam's 32 at once, and idling that steps aside when you play.
+
+### Added
+
+- **Idle**: a new switch at the top of the sidebar flips between Achievements and Idle. In Idle, click games in your list to have Steam count them as played, without opening them. Shift-click adds a range, and quick picks add games played under an hour, games never played, or your favourites.
+- Set a target for each game, as hours idled or as its total on Steam, with +1 h, +5 h and +24 h buttons and a default for new games in Settings → Idle. A game stops by itself when it gets there.
+- Steam counts 32 games at once; add more and they wait their turn.
+- The idle list is kept when you quit, and can start again by itself, including with Start with Windows.
+- Starting a game in Steam that's being idled hands over to the real game straight away, and idling carries on when you close it. You can also pause all idling while you play any game, or idle only between set times.
+- The tray menu shows how many games are idling, with Open Idle, Pause and Stop all.
+- The History tab shows hours idled this week, in total, and for your top games.
+- Each game's playtime shows in the list while in Idle.
+
+### Changed
+
+- The Terms of Use and the Privacy Notice cover idling. Please read section 5 of the Terms on its risks before you idle a game.
+
 ## [1.2.2] - 2026-12-10
 
 A small fix to the Progress page straight after the app opens.
@@ -125,6 +144,7 @@ The first release: see, sort and manage your Steam achievements across your whol
 - Settings tabs for Steam (your account, whether your game details are public, check progress again), Data (backups per game, clear pictures or progress, export everything, reset settings), Updates (with these release notes) and Credits.
 - The trophy-and-crosshair logo, sharp at every size, with a simpler version for small icons.
 
+[1.3.0]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.3.0
 [1.2.2]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.2
 [1.2.1]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.1
 [1.2.0]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.0
