@@ -8,6 +8,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Minor** versions add features.
 - **Patch** versions fix bugs only.
 
+## [1.3.1] - 2026-12-28
+
+A fix for the library not loading after Steam's latest update.
+
+### Fixed
+
+- Your library loads again after Steam's late 2026 update, which changed how Steam stores its list of games. Before, the app stopped with "Could not find file ... appinfo.vdf".
+
 ## [1.3.0] - 2026-12-11
 
 Idle your games so Steam counts the hours, with a target for each, a queue past Steam's 32 at once, and idling that steps aside when you play.
@@ -144,6 +152,7 @@ The first release: see, sort and manage your Steam achievements across your whol
 - Settings tabs for Steam (your account, whether your game details are public, check progress again), Data (backups per game, clear pictures or progress, export everything, reset settings), Updates (with these release notes) and Credits.
 - The trophy-and-crosshair logo, sharp at every size, with a simpler version for small icons.
 
+[1.3.1]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.3.1
 [1.3.0]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.3.0
 [1.2.2]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.2
 [1.2.1]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.1
