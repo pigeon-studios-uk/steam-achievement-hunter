@@ -8,6 +8,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - **Minor** versions add features.
 - **Patch** versions fix bugs only.
 
+## [1.4.0] - 2026-12-28
+
+A clearer error screen that can get you a newer version when the app can't start.
+
+### Added
+
+- If the app can't start because something went wrong, it now checks for a newer version there too, and the error screen has a Check for updates button.
+
+### Changed
+
+- The error screen is clearer: what to do comes first, and the technical details sit in their own box with a copy button.
+
+### Fixed
+
+- Check for updates on the "This version of Steam isn't supported yet" screen now says when you're up to date, instead of seeming to do nothing.
+
 ## [1.3.1] - 2026-12-28
 
 A fix for the library not loading after Steam's latest update.
@@ -152,6 +168,7 @@ The first release: see, sort and manage your Steam achievements across your whol
 - Settings tabs for Steam (your account, whether your game details are public, check progress again), Data (backups per game, clear pictures or progress, export everything, reset settings), Updates (with these release notes) and Credits.
 - The trophy-and-crosshair logo, sharp at every size, with a simpler version for small icons.
 
+[1.4.0]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.4.0
 [1.3.1]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.3.1
 [1.3.0]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.3.0
 [1.2.2]: https://github.com/pigeon-studios-uk/steam-achievement-hunter/releases/tag/v1.2.2
